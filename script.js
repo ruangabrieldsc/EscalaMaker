@@ -44,6 +44,7 @@ const fotosEspeciais = {
     "gabrieli": "fotos/gabrieli.png",
     "pedro lucas": "fotos/pedro lucas.png",
     "emerson": "fotos/emerson.png",
+    "kaua": "fotos/emerson.png",
     "joao": "fotos/joao.png",
     "joao gabriel": "fotos/joao.png",
     "jenifer": "fotos/jenifer.png",
