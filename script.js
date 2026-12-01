@@ -69,7 +69,7 @@ const fotosEspeciais = {
     "duardo": "fotos/eduardo.png",
     "edmilson": "fotos/edmilson.png",
     "lineuzinho": "fotos/lineuzinho.png",
-    "matheus vitor": "fotos/edmilson.png"
+    "matheus vitor": "fotos/lineuzinho.png"
 };
 
 function obterFoto(nome) {
