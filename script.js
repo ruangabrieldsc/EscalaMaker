@@ -64,10 +64,12 @@ const fotosEspeciais = {
     "gean": "fotos/gean.png",
 
     //MADRUGADA
-    "Eduardo": "fotos/eduardo.png",
-    "Du": "fotos/eduardo.png",
-    "Duardo": "fotos/eduardo.png",
-    "Edmilson": "fotos/edmilson.png"
+    "eduardo": "fotos/eduardo.png",
+    "du": "fotos/eduardo.png",
+    "duardo": "fotos/eduardo.png",
+    "edmilson": "fotos/edmilson.png",
+    "lineuzinho": "fotos/lineuzinho.png",
+    "matheus vitor": "fotos/edmilson.png"
 };
 
 function obterFoto(nome) {
