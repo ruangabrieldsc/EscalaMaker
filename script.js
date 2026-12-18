@@ -55,6 +55,7 @@ const fotosEspeciais = {
     "ederson": "fotos/edinho.png",
     "maria petriaggi": "fotos/maria petriaggi.png",
     "kallyl": "fotos/kallyl.png",
+    "mariane": "fotos/mariane.png",
 
     //MANHÃ
 
